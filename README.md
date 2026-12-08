@@ -21,4 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0203-remove-linked-list-elements) |
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
