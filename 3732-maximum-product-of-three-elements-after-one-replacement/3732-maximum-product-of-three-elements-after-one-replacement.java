@@ -1,0 +1,19 @@
+class Solution {
+    public long maxProduct(int[] nums) {
+        long max1 = 0; // Largest absolute value
+        long max2 = 0; // Second largest absolute value
+
+        for (int num : nums) {
+            long absVal = Math.abs((long) num);
+            if (absVal > max1) {
+                max2 = max1;
+                max1 = absVal;
+            } else if (absVal > max2) {
+                max2 = absVal;
+            }
+        }
+
+        // The third element can always be replaced by +10^5 or -10^5 to make the product positive
+        return max1 * max2 * 100_000L;
+    }
+}
