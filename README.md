@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -63,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
