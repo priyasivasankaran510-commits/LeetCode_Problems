@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 ## Two Pointers
 |  |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
