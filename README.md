@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Greedy
 |  |
 | ------- |
@@ -38,12 +39,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -86,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
