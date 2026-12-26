@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -116,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
