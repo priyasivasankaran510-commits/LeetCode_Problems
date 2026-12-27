@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -123,4 +125,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
