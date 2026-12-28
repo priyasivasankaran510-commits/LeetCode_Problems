@@ -47,12 +47,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
