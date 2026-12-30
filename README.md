@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0008-string-to-integer-atoi) |
 | [1844-replace-all-digits-with-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
