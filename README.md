@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 ## Two Pointers
 |  |
@@ -132,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/3894-traffic-signal-color) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
