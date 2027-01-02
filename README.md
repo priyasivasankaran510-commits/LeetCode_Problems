@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/0008-string-to-integer-atoi) |
+| [1796-second-largest-digit-in-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/priyasivasankaran510-commits/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
